@@ -129,7 +129,8 @@ main{display:block}
 .actu-texte>.etiquette{position:absolute;top:20px;right:20px;padding:.3rem .75rem}
 .etiquette{background:#d4003b;color:#fff;font-size:.6875rem;border-radius:3px;text-transform:uppercase}
 .wp-block-column:has(.actus) .actus{grid-template-columns:repeat(auto-fill,minmax(20rem,1fr))}
-.wp-block-column:has(.filtres) .actu img{aspect-ratio:auto;height:auto}
+.wp-block-column:has(.filtres) .actu img,.actus.mosaique .actu img{aspect-ratio:auto;height:auto}
+.actus.mosaique{align-items:start}
 .wp-block-column:has(.filtres) .filtres{justify-content:center}
 .agenda{background:#d4003b;color:#fff;padding:20px 30px 30px;text-align:center}
 .agenda h2,.agenda h3,.agenda a{color:#fff}
@@ -228,7 +229,10 @@ main{display:block}
 /* galeries modifiables dans l'éditeur */
 .wp-block-gallery.has-nested-images{display:grid;grid-template-columns:repeat(auto-fill,minmax(14rem,1fr));gap:1rem;margin:1.25rem 0}
 .wp-block-gallery.has-nested-images figure.wp-block-image{width:auto!important;margin:0}
-.wp-block-gallery.has-nested-images figure.wp-block-image img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.wp-block-gallery.has-nested-images figure.wp-block-image img{width:100%;height:auto}
+/* « Recadrer les images » : cases de même taille, image montrée en entier (affiches, logos, portraits) */
+.wp-block-gallery.has-nested-images.is-cropped figure.wp-block-image img{aspect-ratio:4/3;object-fit:contain!important}
+.wp-block-gallery.has-nested-images:not(.is-cropped){align-items:start;grid-template-columns:repeat(auto-fill,minmax(min(22rem,100%),1fr))}
 .wp-block-gallery.has-nested-images figure.wp-block-image figcaption{position:static;background:none;color:inherit;text-shadow:none;max-height:none;font-size:.85rem;padding:.35rem 0 0}
 .wp-block-quote{border-left:5px solid #d4003b;margin:1.25rem 0;padding:.25rem 1rem}
 .wp-element-caption{font-size:.85rem}
@@ -236,3 +240,9 @@ main{display:block}
 .wp-block-image.aligncenter{display:block;margin-inline:auto;text-align:center}
 .wp-block-image.is-resized img{max-width:100%;height:auto}
 .wp-block-image.is-resized figcaption,.wp-block-image.aligncenter figcaption{display:block}
+/* drapeaux de langue dans le bandeau */
+.heros .rmt-langues,.heros .rmt-langues>.wp-block-group__inner-container{display:flex;gap:.6rem}
+.heros .rmt-langues{margin-top:1rem;justify-content:flex-start}
+.heros .rmt-langues figure{margin:0!important;display:block;width:50px}
+.heros .rmt-langues img{display:block;width:50px;height:32px}
+.heros .rmt-langues a{display:block}
