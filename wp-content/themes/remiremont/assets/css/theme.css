@@ -232,3 +232,7 @@ main{display:block}
 .wp-block-gallery.has-nested-images figure.wp-block-image figcaption{position:static;background:none;color:inherit;text-shadow:none;max-height:none;font-size:.85rem;padding:.35rem 0 0}
 .wp-block-quote{border-left:5px solid #d4003b;margin:1.25rem 0;padding:.25rem 1rem}
 .wp-element-caption{font-size:.85rem}
+/* images affichées à une largeur choisie */
+.wp-block-image.aligncenter{display:block;margin-inline:auto;text-align:center}
+.wp-block-image.is-resized img{max-width:100%;height:auto}
+.wp-block-image.is-resized figcaption,.wp-block-image.aligncenter figcaption{display:block}
