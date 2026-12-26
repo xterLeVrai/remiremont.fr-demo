@@ -198,6 +198,7 @@ main{display:block}
  .bande-actus .actus,.entete-bloc{grid-template-columns:1fr}.entete-bloc p{text-align:left}
  .heros{min-height:18rem}.heros-accueil{min-height:17rem}.heros-article{min-height:22rem}
  .heros .wrap{padding-bottom:2.5rem}
+ .heros::after{background:linear-gradient(180deg,rgba(0,27,79,.5) 0%,rgba(0,27,79,.7) 45%,rgba(0,27,79,.85) 100%)}
  .services li{width:50%}
  .logo img{width:56px}
  .accueil-haut{padding-top:60px}
